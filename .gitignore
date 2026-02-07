@@ -1,0 +1,12 @@
+# System files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Config (if you add any)
+config.json
+.env
